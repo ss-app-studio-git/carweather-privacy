@@ -28,79 +28,17 @@
 </style>
 </head>
 <body>
-
 <h1>CarWeather Privacy Policy</h1>
-<p class="updated">Last updated: August 9, 2026</p>
-
-<p>
-  CarWeather is a weather app for Android and Android Auto that shows live weather for
-  wherever you currently are. This page describes what data the app handles and why.
-</p>
-
-<h2>Data we collect</h2>
-<p>
-  CarWeather does not have a server, an account system, or any analytics or advertising
-  integration. The app talks directly to the National Weather Service's public API
-  (api.weather.gov) to fetch weather data for your location, and to Google Play Services to
-  determine that location. This includes:
-</p>
-<ul>
-  <li>Your device's real-time location (used only to fetch and display weather for where you
-      are &mdash; never stored anywhere except a short-lived on-device cache, never
-      transmitted to the developer)</li>
-  <li>The most recently fetched weather data, cached locally on your device so the app still
-      has something to show if a fetch fails</li>
-  <li>Your display preferences (temperature units, update frequency, and an optional fixed
-      location override you can set from the phone app instead of your real location)</li>
-</ul>
-<p>
-  None of this data leaves your device except the location coordinates sent directly to the
-  National Weather Service's API to request a forecast &mdash; the same kind of request any
-  weather website makes, and not something the developer receives, stores, or has access to.
-</p>
-
-<h2>Permissions and why they're needed</h2>
-<ul>
-  <li><strong>Location</strong> &mdash; used to fetch weather for wherever you currently are.
-      This is required for the app's core function; there is no manual city-entry mode
-      instead, since a car's location is never static.</li>
-  <li><strong>Foreground service / background location</strong> &mdash; used only to keep
-      weather data current while the app is actively showing on your car's display or the
-      phone screen (for example, with the phone's screen off in a pocket or mount during a
-      drive). This does not run when the app isn't in use.</li>
-</ul>
-
-<h2>Android Auto</h2>
-<p>
-  When used with Android Auto, CarWeather displays the same weather data on your car's
-  screen. No additional data is collected for the Android Auto surface beyond what's
-  described above.
-</p>
-
-<h2>Third parties</h2>
-<p>
-  Weather data comes from the National Weather Service (a U.S. federal government agency;
-  see their own policies at
-  <a href="https://www.weather.gov/privacy">weather.gov/privacy</a>). Location is determined
-  via Google Play Services, subject to Google's own privacy policy. CarWeather itself does
-  not share, sell, or transmit your data to any other third party.
-</p>
-
-<h2>Children's privacy</h2>
-<p>
-  CarWeather is not directed at children and does not knowingly collect data from children.
-</p>
-
-<h2>Changes to this policy</h2>
-<p>
-  If this policy changes, the update will be posted on this page with a revised date above.
-</p>
-
-<h2>Contact</h2>
-<p>
-  Questions about this policy can be directed to the developer through CarWeather's Google
-  Play Store listing.
-</p>
-
-</body>
-</html>
+<p class="updated">Updated December 10, 2026</p>
+<p>CarWeather displays weather on your phone and Android Auto. The developer operates no weather server and the app has no accounts, advertising or analytics. Your device requests weather directly from the services below.</p>
+<h2>Location and weather</h2>
+<p>You can allow approximate device location or choose a place yourself. CarWeather uses Android location services, including Google Play services where available. Android’s geocoding provider can receive a place, address or coordinates to look up a location or its name. While car weather is active, a visible foreground service can keep location current when the phone screen is off.</p>
+<p>In the United States, CarWeather requests forecasts, observations and warnings from NOAA’s National Weather Service. Versions supporting Canada request weather from Environment and Climate Change Canada. Requests can include coordinates, a nearby station, a forecast site or a region. For additional Canadian forecasts, dynamical.org receives the selected point rounded to a quarter-degree model grid.</p>
+<p>Radar requests identify the map area and zoom you view, including places you pan to. U.S. imagery and maps come from NOAA and USGS. Canadian imagery and maps come from Environment and Climate Change Canada and Natural Resources Canada. Earlier Canadian test versions also requested place labels from an Esri-hosted mapping service. Each online service receives the network IP address used for the request and handles its own service logs.</p>
+<h2>What stays in the app</h2>
+<p>CarWeather saves recent weather and location information, selected places, preferences, and trial or purchase status on the device. Android backup and device transfer may include eligible app settings and files, depending on your system settings. You can change your selected place, revoke location permission in Android Settings, or clear the app’s local storage there. Clearing local storage does not erase provider logs or Google Play purchase records.</p>
+<h2>Purchases and optional feedback</h2>
+<p>Google Play handles purchases. CarWeather uses the purchase result to unlock features. If you choose to submit a question or suggestion, the Google-hosted feedback form sends the information you enter to the developer. Contact details supplied there are used to respond to your request.</p>
+<h2>Children, updates and contact</h2>
+<p>CarWeather is not directed at children. Policy changes appear on this page with a revised date. For questions about privacy or your feedback, use the developer contact on the <a href="https://play.google.com/store/apps/details?id=com.stsheapps.carweather">CarWeather Play listing</a>.</p>
+<p><a href="sources.html">Weather sources, licences and offline data</a></p></body></html>
